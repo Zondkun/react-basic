@@ -1,0 +1,9 @@
+dialog {
+    position: absolute;
+    width: 400px;
+    margin: 45vh auto;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    z-index: 1;
+}
